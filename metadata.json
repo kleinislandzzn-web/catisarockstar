@@ -1,0 +1,7 @@
+{
+  "name": "CatRender-3D-Hand-Interactive",
+  "description": "A 3D rendering software interface where you can pet a low-poly cat using real-time hand tracking powered by MediaPipe.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
